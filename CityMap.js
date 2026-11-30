@@ -1,3 +1,8 @@
+export class ProceduralGenerator{
+
+}
+
+
 export let map=[["road", 0, "OOOO", 28, 11],
 ["road", 0, "Goal", 29, 11],
 ["road", 0, "OAOO", 30, 11],
